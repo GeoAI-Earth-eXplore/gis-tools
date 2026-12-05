@@ -151,6 +151,8 @@ The goal of this repository is to make useful GIS and geospatial tools easier to
 | [NVIDIA cuSpatial](https://docs.rapids.ai/api/cuspatial/stable/) | GPU-accelerated library for spatial and geometric operations on large geospatial datasets. | NVIDIA RAPIDS | GPU geospatial computing | Open source |
 | [NVIDIA cuDF](https://docs.rapids.ai/api/cudf/stable/) | GPU-accelerated dataframe library useful for large tabular and geospatial analytics workflows. | NVIDIA RAPIDS | GPU dataframes | Open source |
 | [CuPy](https://docs.cupy.dev/en/stable/) | NumPy-compatible GPU array library supporting accelerated numerical computation. | CuPy community | GPU numerical computing | Open source |
+| [NVIDIA cuGeo](https://github.com/NVIDIA/cugeo) | GPU-accelerated geospatial library suite for vector geometry queries, raster processing, and coordinate transformations on NVIDIA GPUs. | NVIDIA | GPU geospatial processing / raster / vector / CRS | Open source / developer preview |
+| [NVIDIA cuRF](https://github.com/NVIDIA/cuRF) | CUDA-accelerated radar signal-processing and simulation library supporting pulse compression, range–Doppler processing, beamforming, detection, and SAR imaging. | NVIDIA | Radar / SAR / GPU signal processing | Open source |
 
 ---
 
